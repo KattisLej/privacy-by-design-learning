@@ -34,3 +34,6 @@ There are different ways to handle this type of issues.
 There are two options:
 Option A. real data - synthesize - synthetic data - anonymize - syntetic anonymized data 
 Option B: real data - anonymize - anonimized data - synthesize - anonymized synthetic data
+
+### European Omnibus
+Digital Omnibus and AI Omnibus.
