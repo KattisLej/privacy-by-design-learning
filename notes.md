@@ -24,3 +24,4 @@ The trained model is like a zip that cannot be unzipped. The question is if it i
 The model itself doesn't contain any personal data in LLM said the Hamburg commissioner 
 for data protection and freedom of information. The edpd considered that AI models with personal data 
 cannot always be considered anonymous.
+The discussion is still ongoing. 
