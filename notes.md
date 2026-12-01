@@ -25,3 +25,12 @@ The model itself doesn't contain any personal data in LLM said the Hamburg commi
 for data protection and freedom of information. The edpd considered that AI models with personal data 
 cannot always be considered anonymous.
 The discussion is still ongoing. 
+
+### Synthetic data
+Real data is inserted into AI and the data is processed as synthetic data.
+The synthetic data can also impose problems when there are outliers. 
+There are different ways to handle this type of issues.
+
+There are two options:
+Option A. real data - synthesize - synthetic data - anonymize - syntetic anonymized data 
+Option B: real data - anonymize - anonimized data - synthesize - anonymized synthetic data
